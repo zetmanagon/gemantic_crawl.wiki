@@ -37,7 +37,7 @@ pip install jieba
 
 pip install newspaper3k
 
-pip install 
+pip install gerapy
 
 安装fireforx
 
