@@ -10,7 +10,8 @@
 
 ## 抓取结果保存到MongoDB
 代码：gemantic_crawl/crawls/crawl_commons/repository/crawl.py
-字段定义：gemantic_crawl/crawls/crawl_commons/items.py
+
+字段：gemantic_crawl/crawls/crawl_commons/items.py
 
 
 # 环境配置
