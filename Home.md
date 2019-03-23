@@ -39,6 +39,9 @@ pip install newspaper3k
 
 pip install gerapy
 
+pip install html-similarity
+
+
 安装fireforx
 
 sudo apt install firefox
