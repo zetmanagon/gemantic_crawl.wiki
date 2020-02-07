@@ -19,6 +19,8 @@
 
 pip install scrapy
 
+pip install selenium
+
 pip install pymongo
 
 pip install scrapy-redis
